@@ -1,0 +1,7 @@
+FUNCTION fibonacci(n):
+    IF n == 0:
+        RETURN 0
+    IF n == 1:
+        RETURN 1
+    ELSE:
+        RETURN fibonacci(n-1) + fibonacci(n-2)
