@@ -1,0 +1,5 @@
+Factorial
+
+Given an integer n≥0, compute:
+
+n!=n×(n−1)×(n−2)⋯1
